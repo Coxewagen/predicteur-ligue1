@@ -1,24 +1,42 @@
 {
- "updatedAt": "2026-11-28T08:45:01Z",
+ "updatedAt": "2026-11-29T08:45:26Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 46,
+ "count": 49,
  "teams": {
-  "RC Lens": [
-   "Michaël Cuisance",
-   "Ruben Aguilar",
-   "Odsonne Édouard",
-   "Maik Nawrocki"
-  ],
   "Paris Saint-Germain": [
+   "Nuno Mendes",
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
   ],
   "RC Strasbourg": [
+   "Dário Essugo",
    "Oso",
-   "Giovanni Reyna",
    "Jeyland Mitchell",
    "Fábio Baldé",
    "Joaquín Panichelli"
+  ],
+  "Olympique Lyonnais": [
+   "Mads Bidstrup",
+   "Clinton Mata",
+   "Tyler Morton",
+   "Pavel Sulc",
+   "Mohamed Ouédraogo"
+  ],
+  "AJ Auxerre": [
+   "Lamine Sy",
+   "Danny Namaso",
+   "Assane Dioussé",
+   "Bryan Okoh"
+  ],
+  "LOSC Lille": [
+   "Tanguy Nianzou",
+   "Tiago Santos",
+   "Hamza Igamane"
+  ],
+  "RC Lens": [
+   "Ruben Aguilar",
+   "Odsonne Édouard",
+   "Maik Nawrocki"
   ],
   "Stade Rennais": [
    "Przemyslaw Frankowski"
@@ -26,16 +44,14 @@
   "Le Havre AC": [
    "Joan Tincrès",
    "Daren Mosengo",
-   "Sota Nakamura",
-   "Rassoul Ndiaye",
    "Timothée Pembélé",
-   "Elias Jelert",
    "Lionel Mpasi-Nzau",
    "Felix Mambimbi",
    "Stephan Zagadou"
   ],
   "FC Lorient": [
-   "Isaak Touré"
+   "Isaak Touré",
+   "Panos Katseris"
   ],
   "ES Troyes AC": [
    "Paolo Gozzi",
@@ -56,11 +72,6 @@
    "Emerson",
    "Derek Cornelius"
   ],
-  "Olympique Lyonnais": [
-   "Tyler Morton",
-   "Pavel Sulc",
-   "Mohamed Ouédraogo"
-  ],
   "Toulouse FC": [
    "Rafik Messali"
   ],
@@ -68,20 +79,12 @@
    "Djibril Sidibé",
    "Adil Bourabaa"
   ],
-  "LOSC Lille": [
-   "Tiago Santos",
-   "Hamza Igamane"
-  ],
   "Stade Brestois": [
    "Raphaël Le Guen",
    "Brendan Chardonnet"
   ],
   "Paris FC": [
    "Nhoa Sangui"
-  ],
-  "AJ Auxerre": [
-   "Assane Dioussé",
-   "Bryan Okoh"
   ]
  }
 }
