@@ -1,91 +1,91 @@
 {
- "updatedAt": "2026-11-30T08:45:29Z",
- "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 50,
- "teams": {
-  "Stade Rennais": [
-   "Brice Samba"
-  ],
-  "Paris Saint-Germain": [
-   "Nuno Mendes",
-   "Désiré Doué",
-   "Khvicha Kvaratskhelia"
-  ],
-  "RC Strasbourg": [
-   "Dário Essugo",
-   "Oso",
-   "Jeyland Mitchell",
-   "Fábio Baldé",
-   "Joaquín Panichelli"
-  ],
-  "AS Monaco": [
-   "Philipp Köhn",
-   "Aleksandr Golovin",
-   "Ansu Fati",
-   "Stanis Idumbo"
-  ],
-  "Olympique Lyonnais": [
-   "Mads Bidstrup",
-   "Clinton Mata",
-   "Tyler Morton",
-   "Pavel Sulc",
-   "Mohamed Ouédraogo"
-  ],
-  "AJ Auxerre": [
-   "Lamine Sy",
-   "Danny Namaso",
-   "Assane Dioussé",
-   "Bryan Okoh"
-  ],
-  "RC Lens": [
-   "Ruben Aguilar",
-   "Odsonne Édouard",
-   "Maik Nawrocki"
-  ],
-  "LOSC Lille": [
-   "Tanguy Nianzou",
-   "Tiago Santos",
-   "Hamza Igamane"
-  ],
-  "Le Havre AC": [
-   "Joan Tincrès",
-   "Daren Mosengo",
-   "Timothée Pembélé",
-   "Lionel Mpasi-Nzau",
-   "Felix Mambimbi",
-   "Stephan Zagadou"
-  ],
-  "FC Lorient": [
-   "Isaak Touré",
-   "Panos Katseris"
-  ],
-  "ES Troyes AC": [
-   "Paolo Gozzi",
-   "Yacouba Koné"
-  ],
-  "OGC Nice": [
-   "Mohamed Abdelmonem",
-   "Antoine Mendy",
-   "Laurent Abergel",
-   "Moïse Bombito"
-  ],
-  "Olympique de Marseille": [
-   "Emerson",
-   "Derek Cornelius"
-  ],
-  "Toulouse FC": [
-   "Rafik Messali"
-  ],
-  "Le Mans FC": [
-   "Djibril Sidibé",
-   "Adil Bourabaa"
-  ],
-  "Stade Brestois": [
-   "Raphaël Le Guen",
-   "Brendan Chardonnet"
-  ],
-  "Paris FC": [
-   "Nhoa Sangui"
-  ]
- }
+  "updatedAt": "2026-12-01T08:45:00Z",
+  "source": "Transfermarkt (joueurs blessés Ligue 1)",
+  "count": 50,
+  "teams": {
+    "Stade Rennais": [
+      "Brice Samba"
+    ],
+    "Paris Saint-Germain": [
+      "Nuno Mendes",
+      "Désiré Doué",
+      "Khvicha Kvaratskhelia"
+    ],
+    "RC Strasbourg": [
+      "Dário Essugo",
+      "Oso",
+      "Jeyland Mitchell",
+      "Fábio Baldé",
+      "Joaquín Panichelli"
+    ],
+    "AS Monaco": [
+      "Philipp Köhn",
+      "Aleksandr Golovin",
+      "Ansu Fati",
+      "Stanis Idumbo"
+    ],
+    "Olympique Lyonnais": [
+      "Mads Bidstrup",
+      "Clinton Mata",
+      "Tyler Morton",
+      "Pavel Sulc",
+      "Mohamed Ouédraogo"
+    ],
+    "AJ Auxerre": [
+      "Lamine Sy",
+      "Danny Namaso",
+      "Assane Dioussé",
+      "Bryan Okoh"
+    ],
+    "RC Lens": [
+      "Ruben Aguilar",
+      "Odsonne Édouard",
+      "Maik Nawrocki"
+    ],
+    "LOSC Lille": [
+      "Tanguy Nianzou",
+      "Tiago Santos",
+      "Hamza Igamane"
+    ],
+    "Le Havre AC": [
+      "Joan Tincrès",
+      "Daren Mosengo",
+      "Timothée Pembélé",
+      "Lionel Mpasi-Nzau",
+      "Felix Mambimbi",
+      "Stephan Zagadou"
+    ],
+    "FC Lorient": [
+      "Isaak Touré",
+      "Panos Katseris"
+    ],
+    "ES Troyes AC": [
+      "Paolo Gozzi",
+      "Yacouba Koné"
+    ],
+    "OGC Nice": [
+      "Mohamed Abdelmonem",
+      "Antoine Mendy",
+      "Laurent Abergel",
+      "Moïse Bombito"
+    ],
+    "Olympique de Marseille": [
+      "Emerson",
+      "Derek Cornelius"
+    ],
+    "Toulouse FC": [
+      "Rafik Messali"
+    ],
+    "Le Mans FC": [
+      "Djibril Sidibé",
+      "Adil Bourabaa"
+    ],
+    "Stade Brestois": [
+      "Raphaël Le Guen",
+      "Brendan Chardonnet"
+    ],
+    "Paris FC": [
+      "Nhoa Sangui"
+    ]
+  }
 }
