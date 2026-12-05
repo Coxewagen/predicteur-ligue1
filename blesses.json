@@ -1,25 +1,53 @@
 {
- "updatedAt": "2026-12-01T08:45:00Z",
+ "updatedAt": "2026-12-05T08:44:58Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 50,
+ "count": 60,
  "teams": {
-  "Stade Rennais": [
-   "Brice Samba"
+  "Olympique de Marseille": [
+   "Alexi Koum",
+   "Emerson",
+   "Derek Cornelius"
+  ],
+  "AJ Auxerre": [
+   "Romain Faivre",
+   "Kévin Danois",
+   "Lamine Sy",
+   "Danny Namaso",
+   "Assane Dioussé",
+   "Bryan Okoh"
   ],
   "Paris Saint-Germain": [
+   "Fabián Ruiz",
    "Nuno Mendes",
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
   ],
+  "Toulouse FC": [
+   "Rasmus Nicolaisen",
+   "Rafik Messali"
+  ],
   "RC Strasbourg": [
+   "Ismaël Doukouré",
+   "Genesis Antwi",
    "Dário Essugo",
    "Oso",
    "Jeyland Mitchell",
    "Fábio Baldé",
    "Joaquín Panichelli"
   ],
+  "OGC Nice": [
+   "Sofiane Diop",
+   "Mohamed Abdelmonem",
+   "Antoine Mendy",
+   "Laurent Abergel",
+   "Moïse Bombito"
+  ],
+  "Stade Rennais": [
+   "Brice Samba"
+  ],
   "AS Monaco": [
    "Philipp Köhn",
+   "Paris Brunner",
    "Aleksandr Golovin",
    "Ansu Fati",
    "Stanis Idumbo"
@@ -31,12 +59,6 @@
    "Pavel Sulc",
    "Mohamed Ouédraogo"
   ],
-  "AJ Auxerre": [
-   "Lamine Sy",
-   "Danny Namaso",
-   "Assane Dioussé",
-   "Bryan Okoh"
-  ],
   "RC Lens": [
    "Ruben Aguilar",
    "Odsonne Édouard",
@@ -46,6 +68,11 @@
    "Tanguy Nianzou",
    "Tiago Santos",
    "Hamza Igamane"
+  ],
+  "ES Troyes AC": [
+   "Yvann Titi",
+   "Paolo Gozzi",
+   "Yacouba Koné"
   ],
   "Le Havre AC": [
    "Joan Tincrès",
@@ -58,23 +85,6 @@
   "FC Lorient": [
    "Isaak Touré",
    "Panos Katseris"
-  ],
-  "ES Troyes AC": [
-   "Paolo Gozzi",
-   "Yacouba Koné"
-  ],
-  "OGC Nice": [
-   "Mohamed Abdelmonem",
-   "Antoine Mendy",
-   "Laurent Abergel",
-   "Moïse Bombito"
-  ],
-  "Olympique de Marseille": [
-   "Emerson",
-   "Derek Cornelius"
-  ],
-  "Toulouse FC": [
-   "Rafik Messali"
   ],
   "Le Mans FC": [
    "Djibril Sidibé",
