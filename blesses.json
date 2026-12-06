@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05T08:44:58Z",
+ "updatedAt": "2026-12-06T08:45:00Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 60,
+ "count": 58,
  "teams": {
   "Olympique de Marseille": [
    "Alexi Koum",
@@ -18,22 +18,20 @@
   ],
   "Paris Saint-Germain": [
    "Fabián Ruiz",
-   "Nuno Mendes",
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
-  ],
-  "Toulouse FC": [
-   "Rasmus Nicolaisen",
-   "Rafik Messali"
   ],
   "RC Strasbourg": [
    "Ismaël Doukouré",
    "Genesis Antwi",
    "Dário Essugo",
    "Oso",
-   "Jeyland Mitchell",
    "Fábio Baldé",
    "Joaquín Panichelli"
+  ],
+  "Toulouse FC": [
+   "Rasmus Nicolaisen",
+   "Rafik Messali"
   ],
   "OGC Nice": [
    "Sofiane Diop",
