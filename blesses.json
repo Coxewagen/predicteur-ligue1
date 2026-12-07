@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-06T08:45:00Z",
+ "updatedAt": "2026-12-07T08:45:04Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 58,
+ "count": 55,
  "teams": {
   "Olympique de Marseille": [
    "Alexi Koum",
@@ -35,20 +35,13 @@
   ],
   "OGC Nice": [
    "Sofiane Diop",
-   "Mohamed Abdelmonem",
    "Antoine Mendy",
    "Laurent Abergel",
    "Moïse Bombito"
   ],
   "Stade Rennais": [
-   "Brice Samba"
-  ],
-  "AS Monaco": [
-   "Philipp Köhn",
-   "Paris Brunner",
-   "Aleksandr Golovin",
-   "Ansu Fati",
-   "Stanis Idumbo"
+   "Brice Samba",
+   "Mahdi Camara"
   ],
   "Olympique Lyonnais": [
    "Mads Bidstrup",
@@ -56,6 +49,12 @@
    "Tyler Morton",
    "Pavel Sulc",
    "Mohamed Ouédraogo"
+  ],
+  "AS Monaco": [
+   "Philipp Köhn",
+   "Paris Brunner",
+   "Aleksandr Golovin",
+   "Ansu Fati"
   ],
   "RC Lens": [
    "Ruben Aguilar",
@@ -73,24 +72,22 @@
    "Yacouba Koné"
   ],
   "Le Havre AC": [
-   "Joan Tincrès",
    "Daren Mosengo",
+   "Joan Tincrès",
    "Timothée Pembélé",
    "Lionel Mpasi-Nzau",
    "Felix Mambimbi",
    "Stephan Zagadou"
   ],
-  "FC Lorient": [
-   "Isaak Touré",
-   "Panos Katseris"
-  ],
   "Le Mans FC": [
    "Djibril Sidibé",
    "Adil Bourabaa"
   ],
+  "FC Lorient": [
+   "Panos Katseris"
+  ],
   "Stade Brestois": [
-   "Raphaël Le Guen",
-   "Brendan Chardonnet"
+   "Raphaël Le Guen"
   ],
   "Paris FC": [
    "Nhoa Sangui"
