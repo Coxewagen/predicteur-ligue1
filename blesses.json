@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-07T08:45:04Z",
+ "updatedAt": "2026-12-08T08:44:57Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 55,
+ "count": 54,
  "teams": {
   "Olympique de Marseille": [
    "Alexi Koum",
@@ -43,18 +43,17 @@
    "Brice Samba",
    "Mahdi Camara"
   ],
+  "AS Monaco": [
+   "Philipp Köhn",
+   "Paris Brunner",
+   "Ansu Fati"
+  ],
   "Olympique Lyonnais": [
    "Mads Bidstrup",
    "Clinton Mata",
    "Tyler Morton",
    "Pavel Sulc",
    "Mohamed Ouédraogo"
-  ],
-  "AS Monaco": [
-   "Philipp Köhn",
-   "Paris Brunner",
-   "Aleksandr Golovin",
-   "Ansu Fati"
   ],
   "RC Lens": [
    "Ruben Aguilar",
