@@ -1,8 +1,16 @@
 {
- "updatedAt": "2026-12-08T08:44:57Z",
+ "updatedAt": "2026-12-09T08:45:20Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 54,
+ "count": 55,
  "teams": {
+  "Olympique Lyonnais": [
+   "Alejandro Gomes Rodríguez",
+   "Mads Bidstrup",
+   "Clinton Mata",
+   "Tyler Morton",
+   "Pavel Sulc",
+   "Mohamed Ouédraogo"
+  ],
   "Olympique de Marseille": [
    "Alexi Koum",
    "Emerson",
@@ -21,6 +29,10 @@
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
   ],
+  "Toulouse FC": [
+   "Rasmus Nicolaisen",
+   "Rafik Messali"
+  ],
   "RC Strasbourg": [
    "Ismaël Doukouré",
    "Genesis Antwi",
@@ -28,10 +40,6 @@
    "Oso",
    "Fábio Baldé",
    "Joaquín Panichelli"
-  ],
-  "Toulouse FC": [
-   "Rasmus Nicolaisen",
-   "Rafik Messali"
   ],
   "OGC Nice": [
    "Sofiane Diop",
@@ -47,13 +55,6 @@
    "Philipp Köhn",
    "Paris Brunner",
    "Ansu Fati"
-  ],
-  "Olympique Lyonnais": [
-   "Mads Bidstrup",
-   "Clinton Mata",
-   "Tyler Morton",
-   "Pavel Sulc",
-   "Mohamed Ouédraogo"
   ],
   "RC Lens": [
    "Ruben Aguilar",
