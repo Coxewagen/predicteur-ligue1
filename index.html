@@ -878,7 +878,7 @@
 <script>
 // Dernière mise à jour des données : à quelle journée elles correspondent et quand.
 // Mis à jour automatiquement par update_stats.py, ou manuellement par Claude.
-let LAST_UPDATE = { matchday: 13, updatedAt: "2026-12-09T21:34:46", note: "" };
+let LAST_UPDATE = { matchday: 13, updatedAt: "2026-12-12T00:14:38", note: "" };
 
 // Historique des résultats, par journée (clé = numéro de journée en texte).
 // Format JSON simple pour que update_stats.py puisse le relire et y ajouter
@@ -1850,9 +1850,9 @@ let MATCHDAY_HISTORY = {
     {
       "home": "AJ Auxerre",
       "away": "Toulouse FC",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "played": true,
       "kickoff": "2026-12-11T19:45:00Z"
     },
     {
@@ -3408,7 +3408,7 @@ let MATCHDAY_HISTORY = {
 // précaution vu le petit échantillon — normal en tout début de saison).
 let TEAMS = [
   { id:532, name:"Angers SCO", scored:0.923, conceded:2.308, form:0.77, played:13, wins:2, draws:2, goalsFor:12, goalsAgainst:30, recentForm:0, streakType:"lose", streakLen:5, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:1, gkOut:false, keyPlayerOut:false, absenceReason:"Lefort (déf., suspendu) absent ; Diatta (cheville, poste non confirmé, non compté) ; Pona malade ; El Ouazzani apte", absenceUpdatedAt:"2026-11-21T12:59:13" },
-  { id:519, name:"AJ Auxerre", scored:1.154, conceded:2.154, form:1.15, played:13, wins:3, draws:3, goalsFor:15, goalsAgainst:28, recentForm:0, streakType:"unbeaten", streakLen:1, restDays:6, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:2, gkOut:false, keyPlayerOut:false, absenceReason:"Okoh et S. Fofana (déf.) absents ; Dioussé et Zaddy (postes non confirmés, non comptés) ; Namaso incertain (cheville) ; Labeau-Lascary n'est plus signalé blessé", absenceUpdatedAt:"2026-11-21T12:59:13" },
+  { id:519, name:"AJ Auxerre", scored:1.154, conceded:2.154, form:1.15, played:13, wins:3, draws:3, goalsFor:15, goalsAgainst:28, recentForm:0, streakType:"unbeaten", streakLen:1, restDays:22, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:2, gkOut:false, keyPlayerOut:false, absenceReason:"Okoh et S. Fofana (déf.) absents ; Dioussé et Zaddy (postes non confirmés, non comptés) ; Namaso incertain (cheville) ; Labeau-Lascary n'est plus signalé blessé", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:512, name:"Stade Brestois", scored:1.769, conceded:1.231, form:2.31, played:13, wins:6, draws:3, goalsFor:23, goalsAgainst:16, recentForm:4, streakType:"lose", streakLen:1, restDays:6, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:2, gkOut:false, keyPlayerOut:true, absenceReason:"Chardonnet (capitaine, déf., mollet, retour d'ici 1-2 semaines) et Le Guen (déf., péroné) absents", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:533, name:"Le Havre AC", scored:0.923, conceded:2.154, form:0.38, played:13, wins:1, draws:2, goalsFor:12, goalsAgainst:28, recentForm:1, streakType:"win", streakLen:1, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:1, absentDefenders:2, gkOut:true, keyPlayerOut:true, absenceReason:"Mpasi (gardien n°1, tendon d'Achille), Pembélé (déf., genou) et Zagadou (déf.) absents ; Nakamura (att., muscle) absent ; Ndiaye, Mosengo et Tincrès (postes non confirmés, non comptés) ; Jelert de retour à l'entraînement", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:535, name:"Le Mans FC", scored:1.308, conceded:1.692, form:1.15, played:13, wins:3, draws:6, goalsFor:17, goalsAgainst:22, recentForm:2, streakType:"unbeaten", streakLen:4, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:1, absentDefenders:2, gkOut:false, keyPlayerOut:true, absenceReason:"Bourabaa (att., ~3 mois, 2e meilleur buteur), Sidibé et Yohou (déf.) absents", absenceUpdatedAt:"2026-11-21T12:59:13" },
@@ -3423,7 +3423,7 @@ let TEAMS = [
   { id:524, name:"Paris Saint-Germain", scored:2.231, conceded:0.923, form:3.85, played:13, wins:10, draws:2, goalsFor:29, goalsAgainst:12, recentForm:5, streakType:"win", streakLen:10, restDays:7, playedEurope:false, europeLevel:null, worldCupPlayers:16, absentAttackers:1, absentDefenders:0, gkOut:false, keyPlayerOut:true, absenceReason:"Kvaratskhelia (att., ligaments croisés) absent ; Marquinhos, Dembélé, Nuno Mendes, Akliouche et Doué de retour", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:529, name:"Stade Rennais", scored:2.154, conceded:2.154, form:2.31, played:13, wins:6, draws:2, goalsFor:28, goalsAgainst:28, recentForm:1, streakType:"win", streakLen:1, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:1, gkOut:false, keyPlayerOut:false, absenceReason:"Frankowski (piston, compté en déf., alerte musculaire en sélection) absent ; Lepaul de retour", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:576, name:"RC Strasbourg", scored:1.615, conceded:2.0, form:1.54, played:13, wins:4, draws:1, goalsFor:21, goalsAgainst:26, recentForm:2, streakType:"lose", streakLen:1, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:1, absentDefenders:0, gkOut:false, keyPlayerOut:true, absenceReason:"Panichelli (att., croisés) absent ; Reyna, F. Baldé, Mitchell et Jørgensen (gardien, léger souci) incertains ; Oyedele (poste non confirmé, non compté)", absenceUpdatedAt:"2026-11-21T12:59:13" },
-  { id:511, name:"Toulouse FC", scored:1.462, conceded:1.462, form:1.54, played:13, wins:4, draws:5, goalsFor:19, goalsAgainst:19, recentForm:2, streakType:"lose", streakLen:1, restDays:7, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:0, gkOut:false, keyPlayerOut:false, absenceReason:"aucun absent compté ; Messali (muscle, jusqu'en décembre, poste non confirmé, non compté) ; Jørgensen incertain ; Donnum et Amougou disponibles", absenceUpdatedAt:"2026-11-21T12:59:13" },
+  { id:511, name:"Toulouse FC", scored:1.462, conceded:1.462, form:1.54, played:13, wins:4, draws:5, goalsFor:19, goalsAgainst:19, recentForm:2, streakType:"lose", streakLen:1, restDays:22, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:0, gkOut:false, keyPlayerOut:false, absenceReason:"aucun absent compté ; Messali (muscle, jusqu'en décembre, poste non confirmé, non compté) ; Jørgensen incertain ; Donnum et Amougou disponibles", absenceUpdatedAt:"2026-11-21T12:59:13" },
   { id:531, name:"ES Troyes AC", scored:0.923, conceded:1.846, form:1.15, played:13, wins:3, draws:2, goalsFor:12, goalsAgainst:24, recentForm:2, streakType:"lose", streakLen:2, restDays:6, playedEurope:false, europeLevel:null, absentAttackers:0, absentDefenders:0, gkOut:false, keyPlayerOut:false, absenceReason:"aucun absent compté ; Gozzi et Y. Koné (postes non confirmés, non comptés) ; Titi, Boura et Ouzenadji de retour", absenceUpdatedAt:"2026-11-21T12:59:13" },
 ];
 
