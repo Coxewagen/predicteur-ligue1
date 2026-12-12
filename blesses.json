@@ -1,8 +1,21 @@
 {
- "updatedAt": "2026-12-11T08:44:48Z",
+ "updatedAt": "2026-12-12T08:45:14Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 55,
+ "count": 59,
  "teams": {
+  "Angers SCO": [
+   "Melvin Zinga",
+   "Maël Gernigon"
+  ],
+  "Paris FC": [
+   "Samir Chergui",
+   "Nhoa Sangui"
+  ],
+  "Le Mans FC": [
+   "Raúl Torrente",
+   "Djibril Sidibé",
+   "Adil Bourabaa"
+  ],
   "Olympique Lyonnais": [
    "Alejandro Gomes Rodríguez",
    "Mads Bidstrup",
@@ -10,6 +23,10 @@
    "Tyler Morton",
    "Pavel Sulc",
    "Mohamed Ouédraogo"
+  ],
+  "Stade Brestois": [
+   "Mamady Diambou",
+   "Raphaël Le Guen"
   ],
   "Olympique de Marseille": [
    "Alexi Koum",
@@ -20,7 +37,6 @@
    "Romain Faivre",
    "Kévin Danois",
    "Lamine Sy",
-   "Danny Namaso",
    "Assane Dioussé",
    "Bryan Okoh"
   ],
@@ -29,9 +45,14 @@
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
   ],
+  "ES Troyes AC": [
+   "Jérémy Le Douaron",
+   "Yvann Titi",
+   "Paolo Gozzi",
+   "Yacouba Koné"
+  ],
   "Toulouse FC": [
-   "Rasmus Nicolaisen",
-   "Rafik Messali"
+   "Rasmus Nicolaisen"
   ],
   "RC Strasbourg": [
    "Ismaël Doukouré",
@@ -66,11 +87,6 @@
    "Tiago Santos",
    "Hamza Igamane"
   ],
-  "ES Troyes AC": [
-   "Yvann Titi",
-   "Paolo Gozzi",
-   "Yacouba Koné"
-  ],
   "Le Havre AC": [
    "Daren Mosengo",
    "Joan Tincrès",
@@ -79,18 +95,8 @@
    "Felix Mambimbi",
    "Stephan Zagadou"
   ],
-  "Le Mans FC": [
-   "Djibril Sidibé",
-   "Adil Bourabaa"
-  ],
   "FC Lorient": [
    "Panos Katseris"
-  ],
-  "Stade Brestois": [
-   "Raphaël Le Guen"
-  ],
-  "Paris FC": [
-   "Nhoa Sangui"
   ]
  }
 }
