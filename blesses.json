@@ -1,8 +1,23 @@
 {
- "updatedAt": "2026-12-12T08:45:14Z",
+ "updatedAt": "2026-12-13T08:45:15Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 59,
+ "count": 66,
  "teams": {
+  "ES Troyes AC": [
+   "Alexandre Phliponeau",
+   "Renaud Ripart",
+   "Ismaël Boura",
+   "Jérémy Le Douaron",
+   "Yvann Titi",
+   "Paolo Gozzi",
+   "Yacouba Koné"
+  ],
+  "Paris Saint-Germain": [
+   "Lucas Beraldo",
+   "Fabián Ruiz",
+   "Désiré Doué",
+   "Khvicha Kvaratskhelia"
+  ],
   "Angers SCO": [
    "Melvin Zinga",
    "Maël Gernigon"
@@ -11,18 +26,27 @@
    "Samir Chergui",
    "Nhoa Sangui"
   ],
-  "Le Mans FC": [
-   "Raúl Torrente",
-   "Djibril Sidibé",
-   "Adil Bourabaa"
-  ],
   "Olympique Lyonnais": [
+   "Julien Duranville",
    "Alejandro Gomes Rodríguez",
+   "Loïs Openda",
    "Mads Bidstrup",
    "Clinton Mata",
    "Tyler Morton",
    "Pavel Sulc",
    "Mohamed Ouédraogo"
+  ],
+  "Le Mans FC": [
+   "Raúl Torrente",
+   "Djibril Sidibé",
+   "Adil Bourabaa"
+  ],
+  "OGC Nice": [
+   "Hicham Boudaoui",
+   "Sofiane Diop",
+   "Antoine Mendy",
+   "Laurent Abergel",
+   "Moïse Bombito"
   ],
   "Stade Brestois": [
    "Mamady Diambou",
@@ -40,17 +64,6 @@
    "Assane Dioussé",
    "Bryan Okoh"
   ],
-  "Paris Saint-Germain": [
-   "Fabián Ruiz",
-   "Désiré Doué",
-   "Khvicha Kvaratskhelia"
-  ],
-  "ES Troyes AC": [
-   "Jérémy Le Douaron",
-   "Yvann Titi",
-   "Paolo Gozzi",
-   "Yacouba Koné"
-  ],
   "Toulouse FC": [
    "Rasmus Nicolaisen"
   ],
@@ -61,12 +74,6 @@
    "Oso",
    "Fábio Baldé",
    "Joaquín Panichelli"
-  ],
-  "OGC Nice": [
-   "Sofiane Diop",
-   "Antoine Mendy",
-   "Laurent Abergel",
-   "Moïse Bombito"
   ],
   "Stade Rennais": [
    "Brice Samba",
