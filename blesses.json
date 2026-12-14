@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-13T08:45:15Z",
+ "updatedAt": "2026-12-14T08:45:07Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 66,
+ "count": 57,
  "teams": {
   "ES Troyes AC": [
    "Alexandre Phliponeau",
@@ -14,7 +14,6 @@
   ],
   "Paris Saint-Germain": [
    "Lucas Beraldo",
-   "Fabián Ruiz",
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
   ],
@@ -23,8 +22,7 @@
    "Maël Gernigon"
   ],
   "Paris FC": [
-   "Samir Chergui",
-   "Nhoa Sangui"
+   "Samir Chergui"
   ],
   "Olympique Lyonnais": [
    "Julien Duranville",
@@ -52,11 +50,6 @@
    "Mamady Diambou",
    "Raphaël Le Guen"
   ],
-  "Olympique de Marseille": [
-   "Alexi Koum",
-   "Emerson",
-   "Derek Cornelius"
-  ],
   "AJ Auxerre": [
    "Romain Faivre",
    "Kévin Danois",
@@ -71,7 +64,6 @@
    "Ismaël Doukouré",
    "Genesis Antwi",
    "Dário Essugo",
-   "Oso",
    "Fábio Baldé",
    "Joaquín Panichelli"
   ],
@@ -80,14 +72,7 @@
    "Mahdi Camara"
   ],
   "AS Monaco": [
-   "Philipp Köhn",
-   "Paris Brunner",
-   "Ansu Fati"
-  ],
-  "RC Lens": [
-   "Ruben Aguilar",
-   "Odsonne Édouard",
-   "Maik Nawrocki"
+   "Paris Brunner"
   ],
   "LOSC Lille": [
    "Tanguy Nianzou",
@@ -96,14 +81,18 @@
   ],
   "Le Havre AC": [
    "Daren Mosengo",
-   "Joan Tincrès",
    "Timothée Pembélé",
    "Lionel Mpasi-Nzau",
    "Felix Mambimbi",
    "Stephan Zagadou"
   ],
-  "FC Lorient": [
-   "Panos Katseris"
+  "Olympique de Marseille": [
+   "Emerson",
+   "Derek Cornelius"
+  ],
+  "RC Lens": [
+   "Odsonne Édouard",
+   "Maik Nawrocki"
   ]
  }
 }
