@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-16T08:44:59Z",
+ "updatedAt": "2026-12-17T08:45:04Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 57,
+ "count": 56,
  "teams": {
   "ES Troyes AC": [
    "Alexandre Phliponeau",
@@ -11,11 +11,6 @@
    "Yvann Titi",
    "Paolo Gozzi",
    "Yacouba Koné"
-  ],
-  "Paris Saint-Germain": [
-   "Lucas Beraldo",
-   "Désiré Doué",
-   "Khvicha Kvaratskhelia"
   ],
   "Angers SCO": [
    "Melvin Zinga",
@@ -78,6 +73,10 @@
    "Tanguy Nianzou",
    "Tiago Santos",
    "Hamza Igamane"
+  ],
+  "Paris Saint-Germain": [
+   "Désiré Doué",
+   "Khvicha Kvaratskhelia"
   ],
   "Le Havre AC": [
    "Daren Mosengo",
