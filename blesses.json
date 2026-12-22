@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-21T08:45:01Z",
+ "updatedAt": "2026-12-22T08:44:57Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 52,
+ "count": 51,
  "teams": {
   "ES Troyes AC": [
    "Alexandre Phliponeau",
@@ -19,8 +19,12 @@
   "Paris FC": [
    "Samir Chergui"
   ],
+  "Le Mans FC": [
+   "Raúl Torrente",
+   "Djibril Sidibé",
+   "Adil Bourabaa"
+  ],
   "Olympique Lyonnais": [
-   "Julien Duranville",
    "Alejandro Gomes Rodríguez",
    "Loïs Openda",
    "Mads Bidstrup",
@@ -28,11 +32,6 @@
    "Tyler Morton",
    "Pavel Šulc",
    "Mohamed Ouédraogo"
-  ],
-  "Le Mans FC": [
-   "Raúl Torrente",
-   "Djibril Sidibé",
-   "Adil Bourabaa"
   ],
   "Stade Brestois": [
    "Mamady Diambou"
@@ -58,6 +57,7 @@
    "Mahdi Camara"
   ],
   "AS Monaco": [
+   "Mohammed Salisu",
    "Paris Brunner"
   ],
   "LOSC Lille": [
@@ -76,13 +76,12 @@
    "Felix Mambimbi",
    "Stephan Zagadou"
   ],
-  "Olympique de Marseille": [
-   "Emerson",
-   "Derek Cornelius"
-  ],
   "RC Lens": [
    "Odsonne Édouard",
    "Maik Nawrocki"
+  ],
+  "Olympique de Marseille": [
+   "Derek Cornelius"
   ],
   "OGC Nice": [
    "Antoine Mendy",
