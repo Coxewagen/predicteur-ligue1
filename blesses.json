@@ -1,8 +1,16 @@
 {
- "updatedAt": "2026-12-24T08:44:55Z",
+ "updatedAt": "2026-12-25T08:45:05Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 51,
+ "count": 52,
  "teams": {
+  "Le Havre AC": [
+   "Ahmed Touba",
+   "Daren Mosengo",
+   "Timothée Pembélé",
+   "Lionel Mpasi-Nzau",
+   "Felix Mambimbi",
+   "Stephan Zagadou"
+  ],
   "ES Troyes AC": [
    "Alexandre Phliponeau",
    "Renaud Ripart",
@@ -68,13 +76,6 @@
   "Paris Saint-Germain": [
    "Désiré Doué",
    "Khvicha Kvaratskhelia"
-  ],
-  "Le Havre AC": [
-   "Daren Mosengo",
-   "Timothée Pembélé",
-   "Lionel Mpasi-Nzau",
-   "Felix Mambimbi",
-   "Stephan Zagadou"
   ],
   "RC Lens": [
    "Odsonne Édouard",
