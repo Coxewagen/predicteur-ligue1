@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-30T08:45:12Z",
+ "updatedAt": "2026-12-31T08:45:09Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 52,
+ "count": 49,
  "teams": {
   "Le Havre AC": [
    "Ahmed Touba",
@@ -32,15 +32,6 @@
    "Djibril Sidibé",
    "Adil Bourabaa"
   ],
-  "Olympique Lyonnais": [
-   "Alejandro Gomes Rodríguez",
-   "Loïs Openda",
-   "Mads Bidstrup",
-   "Clinton Mata",
-   "Tyler Morton",
-   "Pavel Šulc",
-   "Mohamed Ouédraogo"
-  ],
   "Stade Brestois": [
    "Mamady Diambou"
   ],
@@ -57,15 +48,21 @@
    "Ismaël Doukouré",
    "Genesis Antwi",
    "Dário Essugo",
-   "Fábio Baldé",
-   "Joaquín Panichelli"
+   "Fábio Baldé"
+  ],
+  "Olympique Lyonnais": [
+   "Loïs Openda",
+   "Mads Bidstrup",
+   "Clinton Mata",
+   "Tyler Morton",
+   "Pavel Šulc",
+   "Mohamed Ouédraogo"
   ],
   "Stade Rennais": [
    "Brice Samba",
    "Mahdi Camara"
   ],
   "AS Monaco": [
-   "Mohammed Salisu",
    "Paris Brunner"
   ],
   "LOSC Lille": [
