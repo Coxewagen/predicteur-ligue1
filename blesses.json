@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-31T08:45:09Z",
+ "updatedAt": "2027-01-01T08:45:12Z",
  "source": "Transfermarkt (joueurs blessés Ligue 1)",
- "count": 49,
+ "count": 48,
  "teams": {
   "Le Havre AC": [
    "Ahmed Touba",
@@ -26,11 +26,6 @@
   ],
   "Paris FC": [
    "Samir Chergui"
-  ],
-  "Le Mans FC": [
-   "Raúl Torrente",
-   "Djibril Sidibé",
-   "Adil Bourabaa"
   ],
   "Stade Brestois": [
    "Mamady Diambou"
@@ -77,6 +72,10 @@
   "RC Lens": [
    "Odsonne Édouard",
    "Maik Nawrocki"
+  ],
+  "Le Mans FC": [
+   "Djibril Sidibé",
+   "Adil Bourabaa"
   ],
   "Olympique de Marseille": [
    "Derek Cornelius"
